@@ -10,15 +10,15 @@ First of all, how would you like to help out?
 
 # Contributing ideas
 1. Check out [our Trello board of open village ideas](https://trello.com/b/wLXrPjWX/open-source-village-technologies)
-2. Read the "Read me first" board on the left hand side. Click each box to read more
-3. To add ideas you need to be a member, so email contact@openvillage.org to request an invite
-4. Ensure that:
+1. Read the "Read me first" board on the left hand side. Click each box to read more
+1. To add ideas you need to be a member, so email contact@openvillage.org to request an invite
+1. Ensure that:
 a) Your idea isn't already on the board
 b) It's open source and useful
 
 # Discussing Design Guidelines
 Right now, most of our discussion is going on in [Wechat](http://www.wechat.com) and being documented via this Wiki. You'll need to:
-1. Download Wechat for your Android or iPhone
+2. Download Wechat for your Android or iPhone
 2. Chinese team members, how can someone join the group if we're not already connected to them?
 
 # Documenting the Project
