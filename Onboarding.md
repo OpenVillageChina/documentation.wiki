@@ -18,6 +18,7 @@ b) It's open source and useful
 
 # Discussing Design Guidelines
 Right now, most of our discussion is going on in [Wechat](http://www.wechat.com) and being documented via this Wiki. You'll need to:
+
 2. Download Wechat for your Android or iPhone
 2. Chinese team members, how can someone join the group if we're not already connected to them?
 
