@@ -1,1 +1,32 @@
-Nothing here yet
+First of all, how would you like to help out?
+
+* I'd like to contribute ideas for technologies to use in the village
+* I'd like to work on design guidelines
+* I'd like to help document the project
+* I'd like to contribute code to the projects
+* I'd like to help out with translation
+* I'd like to add my own Open Village
+
+# Contributing ideas
+1. Check out [our Trello board of open village ideas](https://trello.com/b/wLXrPjWX/open-source-village-technologies)
+2. Read the "Read me first" board on the left hand side. Click each box to read more
+3. To add ideas you need to be a member, so email contact@openvillage.org to request an invite
+4. Ensure that:
+a) Your idea isn't already on the board
+b) It's open source and useful
+
+# Discussing Design Guidelines
+Right now, most of our discussion is going on in [Wechat](http://www.wechat.com) and being documented via this Wiki. You'll need to:
+1. Download Wechat for your Android or iPhone
+2. .... (Chinese team members - how can someone join the group if we're not already connected to them??)
+
+# Documenting the Project
+Our documentation process starts on our Wiki, right here! You'll need to:
+1. [Set up an account on Github](https://github.com/join). Just go for the free option
+2. Reach out to us, via email, [Twitter](http://www.twitter.com/opensourceville) or some other way, let us know your Github username and what you'd like to document, and we'll add you as a contributor
+
+# Contributing Code
+We're not really at the coding stage yet. When the time comes we'll be forking select open-source projects and adapting them for the village. Keep your eyes on our [website](http://www.openvillage.org) for news on that.
+
+# Adding your own Open Village
+Again, most of this is going via the Wechat group. Check out the section on "discussing design guidelines" above and follow those instructions.
