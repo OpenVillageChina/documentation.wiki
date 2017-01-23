@@ -24,6 +24,7 @@ Right now, most of our discussion is going on in [Wechat](http://www.wechat.com)
 
 # Documenting the Project
 Our documentation process starts on our Wiki, right here! You'll need to:
+
 1. [Set up an account on Github](https://github.com/join). Just go for the free option
 2. Reach out to us, via email, [Twitter](http://www.twitter.com/opensourceville) or some other way, let us know your Github username and what you'd like to document, and we'll add you as a contributor
 
