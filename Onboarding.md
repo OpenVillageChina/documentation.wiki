@@ -6,6 +6,7 @@ First of all, how would you like to help out?
 * I'd like to contribute code to the projects
 * I'd like to help out with translation
 * I'd like to add my own Open Village
+* I'd like to help out some other way
 
 # Contributing ideas
 1. Check out [our Trello board of open village ideas](https://trello.com/b/wLXrPjWX/open-source-village-technologies)
@@ -28,5 +29,13 @@ Our documentation process starts on our Wiki, right here! You'll need to:
 # Contributing Code
 We're not really at the coding stage yet. When the time comes we'll be forking select open-source projects and adapting them for the village. Keep your eyes on our [website](http://www.openvillage.org) for news on that.
 
+# Helping with Translation
+We need our content in Chinese and English, though if you'd like to spread the word in other languages, go for it! If you'd like to help translate our official website or documentation wiki, get in touch and let us know. If you'd like to translate the wiki we'll also need your Github username.
+
+All of the content on our wiki is Creative Commons BY-SA 3.0 licensed. Right now we're really only looking for Chinese translation, so if you want to translate it to Spanish, Klingon, Esperanto, Welsh, or any other language, just go for it!
+
 # Adding your own Open Village
 Again, most of this is going via the Wechat group. Check out the section on "discussing design guidelines" above and follow those instructions.
+
+# Helping out in other ways
+Just reach out to us and let us know. We'll take all the help we can get ;)
